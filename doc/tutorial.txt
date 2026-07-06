@@ -64,12 +64,12 @@ move your cursor to the beginning of the line at |starthere| (below)
 <4>  press `#AB`   
 <6>  press `#-PB`  
 <8>  press `#-BT`  
-<10> press `#SEUB`   
+<10> press `#SUB`   
 <12> press `#SP-B` 
 <14> press `#SAB`
 <16> press `#S-PB` 
 <18> press `#S-BT`
-<20> press `#STEUB`
+<20> press `#STUB`
 
 
 <24> congratulations on finishing the relative number challenge!
@@ -103,7 +103,7 @@ Plover-vim is built with space suppression which is often more favorable for cod
 
 <3>let's do this again but more efficiently!
 How? Well, we use `#` to `prefix` the command with `escape`
-{instructions}
+{instructions} (from now on, you should stay in insert mode!)
 `#SKW-RLTZ` → escape I (SKW is left hand `i` for fingerspelling)
 `#W-RLTZ` → `W` (next word)
 `#SKW-LTZ` → `i` (only required for escaped_customised.py)
@@ -111,7 +111,7 @@ How? Well, we use `#` to `prefix` the command with `escape`
 `AO*LTZ` → `space` (performs a space)
 {write the sentence below}
 <9>the brown fox jumps over the lazy dog.
-`<8>the quick brown fox jumps over the lazy dog.`
+`<9>the quick brown fox jumps over the lazy dog.`
 
 let's learn the rest of left hand fingerspelling (Abby):
 `SK-LTZ` → e
@@ -140,7 +140,7 @@ let's learn how to do terminal splits using `EU`!
 {read instructions}
 `#S-R` → `1 down`
 `#SKW-RLTZ` → `escape I` (SKW is left hand `i` for fingerspelling)
-`SR-FLTZ` → `control(v)` (block-wise visual mode)
+`#SR-FLTZ` → `control(v)` (block-wise visual mode)
 `#P-R` → `3 down`
 `TKPW-LTZ` → `g`
 `AFLTZ` → `control(a)` (increment)
@@ -153,7 +153,7 @@ let's learn how to do terminal splits using `EU`!
 `2`
 `3`
 `4`
-<8> {read below}
+<9> {read below}
 Here the available defaults for Josiah modifiers feel free to change to your liking:
 prefixes = { "#": "control(j)",
         "E": "escape",  # EscapE
@@ -229,7 +229,7 @@ Now we learn `r<object>`
 `#W-RLTZ` → `W` (forward a word)
 `T-PTZ` → `rt` (replace with t)
 `W-LTZ × 3` → `w × 3`  (forward 3 words)
-`P-FRTZ` → `rP` (replace with P)
+`P-RPTZ` → `rP` (replace with P)
 `#W-LTZ` → `w` (forward a word)
 `SKW-PTZ` → `ri` (replace with i)
 {edit sentence}
@@ -397,7 +397,7 @@ the final one: coPying
 `RULTDZ` → `fr` (forward r)
 `#TK*UPLTDZ` → `yt:` (coPy to :)
 `#OLTZ` → `o` (new line)
-`#PLTZ` → `p` (paste)
+`#P-LTZ` → `p` (paste)
 {edit sentence}
 <7>def reverseLinkedList(head):
 `<7>def reverseLinkedList(head):`
@@ -409,13 +409,13 @@ putting it all together:
 `WRULTDZ` → `fu` (forward u)
 `#TPHAO*UPLTDZ` → `yt{` (yank forward {)
 `#OLTZ` → `o` (new line)
-`#PLTZ` → `p` (paste)
-`TPH*ELTDZ` → `Fn` (backward n)
-`#TPH*EBLTDZ` → `dT(` (delete backward `(`)                                                   ))
+`#P-LTZ` → `p` (paste)
+`TPHELTDZ` → `Fn` (backward n)
+`#TPH*EBLTDZ` → `dT(` (delete backward `(`)
 {edit sentence}
 <9>Node* updateTree(Node* node){}
-`<9>Node* updateTree(Node* head){}`
-`updateTree(head)`
+`<9>Node* updateTree(Node* node){}`
+`updateTree(node)`
 
 ==============================================================================
 command-object                                                   *plover-vim-command-object*
@@ -446,9 +446,9 @@ let's first learn `c<middle><object>`
 <3>{read instructions}
 `#SKW-RLTZ` → `escape I` (SKW is left hand `i` for fingerspelling)
 `KWRO*EBLTSZ` → `ci]` (delete inner bracket)
-`KWRAO*UBLTSZ` → `ca}` (delete inner brace)
+`KWRAO*UBLTSZ` → `ca}` (delete outer brace)
 `#W-RLTZ` → `W` (next word)
-`KWRA*EBLTSZ` → `ca>` (delete inner angle bracket)
+`KWRA*UBLTSZ` → `ca>` (delete outer angle bracket)
 {edit sentence}
 <7> why not[just] use d instead of c? Well {I guess}d <just>is not needed in plover vim...
 `<7> why not[] use d instead of c? Well d is not needed in plover vim...`
@@ -462,12 +462,12 @@ let's learn how to yank and paste text objects!
 `#P-LTZ` → `p` (paste)
 <5>
 `#PW-RLTZ × 2` → `B × 2` (backwards 2 words)
-`WERLTSZ` → `yiw` (yank inner word)
+`WERPLTSZ` → `yiw` (yank inner word)
 `#ARLTZ` → `A` (go to end of line)
 `#P-LTZ` → `p` (paste)
 {edit sentence}
 <6>yank me 
-`<6>yank me <9>yank me`
+`<6>yank me <6>yank me`
 
 Let's learn how to visualise (highlight) text objects!
 `F` → `v` (Fisualise)
@@ -480,7 +480,7 @@ Let's learn how to visualise (highlight) text objects!
 `WR-LTZ` → `u` (lowercase)
 {edit sentence}
 <8>wHAT DOES -F even stand for? Fish? Frisbee? Fisualise?
-`<9>What does -F even stand for? Fish? Frisbee? Fisualise?`
+`<8>What does -F even stand for? Fish? Frisbee? Fisualise?`
 
 let's combine both yank and highlight on braces and brackets.
 <4>{instructions}
@@ -488,7 +488,7 @@ let's combine both yank and highlight on braces and brackets.
 `KWRAO*EPLTSZ` → `yi}` (yank inner brace)
 `#S-R` → `down` (down 1 line)
 `KWRAO*UFLTSZ` → `va}` (visualise outer brace)
-`#P-LTZ` → `p` (paste)
+`P-LTZ` → `p` (paste)
 <6>
 `#S-B` → `up` (up 1 line)
 `KWRO*EPLTSZ` → `yi]` (yank inner bracket)
@@ -513,19 +513,19 @@ The final test... Let's do this
 `KWRO*EPLTSZ` → `yi]` (yank inner bracket)
 `#S-R` → `down` (down 1 line)
 `KWRO*UFLTSZ` → `va]` (visualise outer bracket)
-`#P-LTZ` → `p` (paste)
+`P-LTZ` → `p` (paste)
 <6>
 `#S-B` → `up` (up 1 line)
 `KWRAO*EPLTSZ` → `yi}` (yank inner brace)
 `#S-R` → `down` (down 1 line)
 `KWRAO*UFLTSZ` → `va}` (visualise outer brace)
-`#P-LTZ` → `p` (paste)
+`P-LTZ` → `p` (paste)
 <6>
 `#S-B` → `up` (up 1 line)
 `KWR*EPLTSZ` → `yi)` (yank inner parenthesis)
 `#S-R` → `down` (down 1 line)
 `KWR*UFLTSZ` → `va)` (visualise outer parenthesis)
-`#P-LTZ` → `p` (paste)
+`P-LTZ` → `p` (paste)
 {edit sentence}
 `use text here to edit text below: [coPy]{Fisualise}(Blot)`
 <8>cONGRATULATIONS YOU have now learnt [yank], {visualise} and (delete)!
